@@ -7,7 +7,7 @@ name = "Plik"
 description.en = "Temporary file upload system (Wetransfer like)"
 description.fr = "Application de partage de fichiers temporaires"
 
-version = "1.5.0~ynh1"
+version = "1.5.1~ynh1"
 
 maintainers = ["otm33GH"]
 
@@ -63,14 +63,14 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/root-gg/plik/releases/download/1.5.0/plik-server-1.5.0-linux-amd64.tar.gz"
-    amd64.sha256 = "1f4cf703aadd6baf10133ea519abdc40205b48163bd5e09f870e89fd14b9eda9"
+    amd64.url = "https://github.com/root-gg/plik/releases/download/1.5.1/plik-server-1.5.1-linux-amd64.tar.gz"
+    amd64.sha256 = "005c81ce62f559c51c7f70e98a122dda4b41a19b30c69f7e199f1850eabbea84"
 
-    arm64.url = "https://github.com/root-gg/plik/releases/download/1.5.0/plik-server-1.5.0-linux-arm64.tar.gz"
-    arm64.sha256 = "565cef7fd8dbd5c2603da7ab631683dedc082b329660ca52ca5930b75f754ce7"
+    arm64.url = "https://github.com/root-gg/plik/releases/download/1.5.1/plik-server-1.5.1-linux-arm64.tar.gz"
+    arm64.sha256 = "e71ccc374c511d1f9e705ef276901163706e1042efb114e00781683200df3ef3"
 
-    armhf.url = "https://github.com/root-gg/plik/releases/download/1.5.0/plik-server-1.5.0-linux-arm.tar.gz"
-    armhf.sha256 = "d0cabce71906e59f1f4788dca315b3747dec400dafd4abfcfe08d49421a5fa5a"
+    armhf.url = "https://github.com/root-gg/plik/releases/download/1.5.1/plik-server-1.5.1-linux-arm.tar.gz"
+    armhf.sha256 = "137d1b0a927a039799e2cb8b286046f9b843b50a2bcabef6506286db83f6e11f"
 
     autoupdate.asset.amd64 = "plik-server-.*-linux-amd64.tar.gz"
     autoupdate.asset.arm64 = "plik-server-.*-linux-arm64.tar.gz"
